@@ -37,16 +37,16 @@ GitHub: https://github.com/AKOLA01
 ## Dashboard Screenshots
 
 ### 1. Overview
-![Overview](Screenshot%202026-12-01%20221307.png)
+![Overview](overview.png)
 
 ### 2. Sentiment Analysis
-![Sentiment Analysis](Screenshot%202026-12-01%20221330.png)
+![Sentiment Analysis](sentiment-analysis.png)
 
 ### 3. Customer Complaints
-![Customer Complaints](Screenshot%202026-12-01%20221356.png)
+![Customer Complaints](customer-complaints.png)
 
 ### 4. Review Trends
-![Review Trends](Screenshot%202026-12-01%20221442.png)
+![Review Trends](review-trends.png)
 
 ### 5. Rating Analysis
-![Rating Analysis](Screenshot%202026-12-01%20221504.png)
+![Rating Analysis](rating-analysis.png)
