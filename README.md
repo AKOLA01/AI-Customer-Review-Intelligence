@@ -31,3 +31,22 @@ The dashboard provides insights into customer sentiment, customer ratings, revie
 Abdullah Kola
 
 GitHub: https://github.com/AKOLA01
+
+---
+
+## Dashboard Screenshots
+
+### 1. Overview
+![Overview](Screenshot%202026-12-01%20221307.png)
+
+### 2. Sentiment Analysis
+![Sentiment Analysis](Screenshot%202026-12-01%20221330.png)
+
+### 3. Customer Complaints
+![Customer Complaints](Screenshot%202026-12-01%20221356.png)
+
+### 4. Review Trends
+![Review Trends](Screenshot%202026-12-01%20221442.png)
+
+### 5. Rating Analysis
+![Rating Analysis](Screenshot%202026-12-01%20221504.png)
