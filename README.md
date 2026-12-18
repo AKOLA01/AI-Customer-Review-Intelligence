@@ -25,7 +25,7 @@ Developed a customer review intelligence solution to analyse customer feedback, 
 The dashboard provides insights into customer sentiment, customer ratings, review trends and complaint categories.
 
 ## Project File
-`AI_Customer_Review_Intelligence.pbix`
+The Power BI report is stored in the repository as [`AI_Customer_Review_Intelligence.pbix.pbix`](AI_Customer_Review_Intelligence.pbix.pbix).
 
 ## Author
 Abdullah Kola
